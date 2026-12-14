@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "expressway": {
+      "type": "http",
+      "url": "https://api.expressway.ai/ai"
+    }
+  }
+}

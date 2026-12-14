@@ -1,0 +1,12 @@
+{
+  "name": "expressway",
+  "owner": {
+    "name": "Expressway"
+  },
+  "plugins": [
+    {
+      "name": "expressway",
+      "source": "./plugins/expressway"
+    }
+  ]
+}
