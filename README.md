@@ -45,7 +45,7 @@ This repository gives steps for Claude Code only.
 - `plugins/expressway/.claude-plugin/plugin.json` holds the plugin's name, version and one-line description.
 - `plugins/expressway/.mcp.json` tells Claude Code to connect to Expressway at `https://api.expressway.ai/ai`.
 
-It also holds this README and the LICENSE.
+It also holds this README, the LICENSE, and a CODEOWNERS file that names who must approve any change to this repository.
 
 ## What your AI client can read
 
